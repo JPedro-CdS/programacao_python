@@ -1,0 +1,8 @@
+Nome = "A"
+Idade = 1
+Cidade = "B"
+Título = "Dados dadísticos de datação datada"
+print(Título)
+print("Nome:", Nome)
+print("Idade:", Idade)
+print("Cidade:", Cidade)

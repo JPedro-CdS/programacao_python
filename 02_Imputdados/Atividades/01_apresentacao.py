@@ -1,0 +1,12 @@
+nome = input("Digite seu nome: ")
+cidade = input("Digite sua Cidade: ")
+profissão = input("Digite sua profissão: ")
+linha = "=" * 40
+print(linha)
+print("Ficha de Apresentação")
+print(linha)
+print("")
+print(f"Cidade: {cidade}")
+print(f"Nome: {nome}")
+print("Profissão: ", profissão)
+print(linha)

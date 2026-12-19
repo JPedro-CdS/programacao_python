@@ -1,0 +1,11 @@
+Marca = "A"
+Processador = "B"
+MemoriaRAM = 32
+Armazenamento = 124
+Preço = 1000.1
+Equipamento = "Computador"
+
+print(f"Marca: {Marca}")
+print("Processador:", Processador)
+print(f"Armazenamento: {Armazenamento} GB")
+

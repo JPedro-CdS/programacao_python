@@ -1,0 +1,6 @@
+A = input("Nome: ")
+B = int(input("Número de Cadastro: "))
+C = float(input("Salário: "))
+print("Funcionário Bacanudo(a):", A)
+print("Número de Cadastro:", B)
+print(f"Salário: R$ {C:.2f}")

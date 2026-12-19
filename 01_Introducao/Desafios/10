@@ -1,0 +1,21 @@
+from builtins import print
+
+
+Código = 1
+Nome = "A"
+Categoria = "B"
+Preço_de_compra = 100
+Preço_de_venda = 250
+Quantidade = 3000
+Custo_estoque = Preço_de_compra * Quantidade
+Receita_potencial = Preço_de_venda * Quantidade
+lucro_bruto_potencial = Receita_potencial - Custo_estoque
+print("Nome:", Nome)
+print(f"Código: {Código}")
+print("Categoria:", Categoria)
+print(f"Custo por unidade: R$ - {Preço_de_compra:.2f}")
+print(f"Preço de Venda: R$ {Preço_de_venda:.2f}")
+print(f"Quantidade em Estoque: {Quantidade}")
+print(f"Custo de Estoque: R$ - {Custo_estoque:.2f}")
+print(f"Receita potencial: R$ {Receita_potencial:.2f}")
+print(f"Lucro bruto: R$ {lucro_bruto_potencial:.2f}")
